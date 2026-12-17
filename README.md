@@ -12,8 +12,6 @@ Versión: **1.1.2**
 SHA-256 del ejecutable: `bae585fb04754df076513e58e7dfc9af77dc56d4c4a17c090726c050b88bb352`  
 Tamaño: `58893219` bytes
 
-Versiones anteriores: [gateway-1.1.1.exe](gateway-1.1.1.exe) · [gateway-1.1.0.exe](gateway-1.1.0.exe)
-
 ## Uso
 
 Coloca `gateway.exe` en una carpeta con su `data\` (o crea el primer
