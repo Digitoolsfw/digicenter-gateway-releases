@@ -5,12 +5,14 @@ gateway de DigiCenter. El código fuente no se publica aquí.
 
 ## Descarga
 
-- [gateway-1.1.0.exe](gateway-1.1.0.exe)
+- [gateway-1.1.1.exe](gateway-1.1.1.exe)
 - [manifest.json](manifest.json) — inventario firmado de la versión actual
 
-Versión: **1.1.0**  
-SHA-256 del ejecutable: `29f192641c1c329b1f24ad21bf3bd265f6eb600c7acb6dfd04e50bc5440b8676`  
-Tamaño: `58883350` bytes
+Versión: **1.1.1**  
+SHA-256 del ejecutable: `3c48dce2ad8c364fdb719cfec18992709aecce823ab82afa0dec9852c975411f`  
+Tamaño: `58891243` bytes
+
+Versión anterior: [gateway-1.1.0.exe](gateway-1.1.0.exe)
 
 ## Uso
 
@@ -28,6 +30,9 @@ Ejemplo de arranque (ajusta la IP de la placa si hace falta):
 La web queda en `http://127.0.0.1:8080/`. El ejecutable incluye la interfaz web y
 el gateway; no requiere Node.js instalado.
 
+Al arrancar, el ejecutable abre la web en el navegador por defecto del usuario.
+Se puede desactivar con `--no-open` o `DIGICENTER_OPEN_BROWSER=0`.
+
 ## Actualizaciones
 
 El ejecutable consulta por defecto:
@@ -39,6 +44,9 @@ aplicarla verifica la firma Ed25519 del manifiesto, el tamaño y el SHA-256 del
 ejecutable. Si hay una configuración, lectura/escritura de CV o descarga en
 curso, la actualización espera. Después reinicia el gateway; los datos locales
 se conservan y las sesiones en memoria se invalidan (hay que volver a entrar).
+Cuando hay una versión nueva disponible, la página **Ajustes de DigiCenter**
+muestra una píldora con la versión; tras un reinicio automático no se abre otra
+pestaña del navegador.
 
 Variables opcionales:
 
