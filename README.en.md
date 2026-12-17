@@ -48,6 +48,10 @@ The **DigiCenter settings** page shows the status in a pill ("Updates: up to
 date" or "Update available") and an `aria-live` region announces changes to
 screen readers. After an automatic restart no new browser tab is opened.
 
+The update manifest is signed with Ed25519, but the executable itself **is not
+Authenticode-signed**. Windows may show a SmartScreen warning when downloading
+or running it; this does not affect the updater.
+
 Optional environment variables:
 
 - `DIGICENTER_UPDATE_DISABLE=1` — disables update checks.

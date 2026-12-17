@@ -49,6 +49,10 @@ beállítások** oldal píldorán mutatja az állapotot („Frissítések: napra
 vagy „Frissítés elérhető”), és egy `aria-live` régió bemondja a változásokat a
 képernyőolvasóknak. Automatikus újraindítás után nem nyílik újabb böngészőlap.
 
+A frissítési jegyzék Ed25519 aláírással rendelkezik, de maga az `.exe` **nem
+Authenticode-aláírt**. A Windows SmartScreen figyelmeztetést mutathat letöltéskor
+vagy indításkor; ez nem érinti a frissítőt.
+
 Opcionális környezeti változók:
 
 - `DIGICENTER_UPDATE_DISABLE=1` — letiltja a frissítésellenőrzést.

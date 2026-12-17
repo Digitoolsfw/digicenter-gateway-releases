@@ -49,6 +49,10 @@ La página **Ajustes de DigiCenter** muestra una píldora con el estado
 `aria-live` anuncia los cambios a los lectores de pantalla. Tras un reinicio
 automático no se abre otra pestaña del navegador.
 
+El manifiesto de actualización está firmado con Ed25519, pero el ejecutable
+**no está firmado con Authenticode**. Windows puede mostrar un aviso de
+SmartScreen al descargarlo o ejecutarlo; no afecta al actualizador.
+
 Variables opcionales:
 
 - `DIGICENTER_UPDATE_DISABLE=1` — desactiva la comprobación de actualizaciones.
