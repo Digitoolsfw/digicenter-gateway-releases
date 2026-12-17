@@ -1,0 +1,60 @@
+# DigiCenter Gateway — Kiadások
+
+Nyelvek: [Español](README.md) · [English](README.en.md) · [Magyar](README.hu.md)
+
+Nyilvános adattár, amely **csak a DigiCenter gateway binárisait és aláírt
+frissítési jegyzékét** tartalmazza. A forráskód itt nem jelenik meg.
+
+## Letöltés
+
+- [gateway-1.1.3.exe](gateway-1.1.3.exe)
+- [manifest.json](manifest.json) — az aktuális verzió aláírt jegyzéke
+
+Verzió: **1.1.3**  
+Az .exe SHA-256 értéke: `ee76c3b35c39f786e8562067c8af12878cec65d7908d026db3a56c3f8fa89e7f`  
+Méret: `58894517` bájt
+
+## Használat
+
+Helyezd a `gateway.exe` fájlt egy mappába a `data\` mappájával (vagy hozd létre
+az első rendszergazdát a webes felületről). Őrizd meg a helyi fájlokat:
+`users.json`, `board-pass.txt`, `cvtable.json`, `board.json` és `audit.log`.
+Az `.exe` a saját maga mellett lévő `data\` mappát használja.
+
+Példa indításra (ha szükséges, igazítsd a központ IP-címét):
+
+```powershell
+.\gateway.exe --board 192.168.0.102:21105 --listen 8080
+```
+
+A webes felület a `http://127.0.0.1:8080/` címen érhető el. Az `.exe` tartalmazza
+a webes felületet és a gateway-t; nem igényel Node.js-t.
+
+Indításkor az `.exe` az alapértelmezett böngészőben nyitja meg a webes felületet.
+Letiltható a `--no-open` kapcsolóval vagy a `DIGICENTER_OPEN_BROWSER=0`
+beállítással.
+
+## Frissítések
+
+Az `.exe` alapértelmezés szerint ezt kérdezi le:
+
+`https://raw.githubusercontent.com/Digitoolsfw/digicenter-gateway-releases/main/manifest.json`
+
+Indításkor és 6 óránként ellenőrzi, hogy van-e újabb verzió. Telepítés előtt
+ellenőrzi a jegyzék Ed25519 aláírását, a méretet és az `.exe` SHA-256 értékét.
+Ha éppen konfiguráció, CV-olvasás/írás vagy letöltés folyik, a frissítés vár.
+Ezután újraindítja a gateway-t; a helyi adatok megmaradnak, a memóriában lévő
+munkamenetek érvénytelenné válnak (újra kell jelentkezni). A **DigiCenter
+beállítások** oldal píldorán mutatja az állapotot („Frissítések: naprakész”
+vagy „Frissítés elérhető”), és egy `aria-live` régió bemondja a változásokat a
+képernyőolvasóknak. Automatikus újraindítás után nem nyílik újabb böngészőlap.
+
+Opcionális környezeti változók:
+
+- `DIGICENTER_UPDATE_DISABLE=1` — letiltja a frissítésellenőrzést.
+- `DIGICENTER_UPDATE_URL` — felülírja a jegyzék URL-jét.
+- `DIGICENTER_UPDATE_INTERVAL_MS` — módosítja az ellenőrzés időközét.
+
+A titkos aláíró kulcs nincs ebben az adattárban és az `.exe`-ben sem. Csak a
+nyilvános fele van beépítve a gateway-be. Ne szerkeszd kézzel a `manifest.json`
+fájlt, ha nem írod alá újra.

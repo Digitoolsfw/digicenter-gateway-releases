@@ -1,5 +1,7 @@
 # DigiCenter Gateway — Releases
 
+Idiomas: [Español](README.md) · [English](README.en.md) · [Magyar](README.hu.md)
+
 Repositorio público **solo de binarios y manifiestos de actualización** del
 gateway de DigiCenter. El código fuente no se publica aquí.
 
@@ -22,7 +24,7 @@ junto al propio ejecutable.
 Ejemplo de arranque (ajusta la IP de la placa si hace falta):
 
 ```powershell
-.\gateway.exe --board 192.168.100.190:21105 --listen 8080
+.\gateway.exe --board 192.168.0.102:21105 --listen 8080
 ```
 
 La web queda en `http://127.0.0.1:8080/`. El ejecutable incluye la interfaz web y
