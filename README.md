@@ -5,12 +5,12 @@ gateway de DigiCenter. El código fuente no se publica aquí.
 
 ## Descarga
 
-- [gateway-1.1.2.exe](gateway-1.1.2.exe)
+- [gateway-1.1.3.exe](gateway-1.1.3.exe)
 - [manifest.json](manifest.json) — inventario firmado de la versión actual
 
-Versión: **1.1.2**  
-SHA-256 del ejecutable: `bae585fb04754df076513e58e7dfc9af77dc56d4c4a17c090726c050b88bb352`  
-Tamaño: `58893219` bytes
+Versión: **1.1.3**  
+SHA-256 del ejecutable: `ee76c3b35c39f786e8562067c8af12878cec65d7908d026db3a56c3f8fa89e7f`  
+Tamaño: `58894517` bytes
 
 ## Uso
 
