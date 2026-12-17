@@ -5,14 +5,14 @@ gateway de DigiCenter. El código fuente no se publica aquí.
 
 ## Descarga
 
-- [gateway-1.1.1.exe](gateway-1.1.1.exe)
+- [gateway-1.1.2.exe](gateway-1.1.2.exe)
 - [manifest.json](manifest.json) — inventario firmado de la versión actual
 
-Versión: **1.1.1**  
-SHA-256 del ejecutable: `3c48dce2ad8c364fdb719cfec18992709aecce823ab82afa0dec9852c975411f`  
-Tamaño: `58891243` bytes
+Versión: **1.1.2**  
+SHA-256 del ejecutable: `bae585fb04754df076513e58e7dfc9af77dc56d4c4a17c090726c050b88bb352`  
+Tamaño: `58893219` bytes
 
-Versión anterior: [gateway-1.1.0.exe](gateway-1.1.0.exe)
+Versiones anteriores: [gateway-1.1.1.exe](gateway-1.1.1.exe) · [gateway-1.1.0.exe](gateway-1.1.0.exe)
 
 ## Uso
 
@@ -44,9 +44,10 @@ aplicarla verifica la firma Ed25519 del manifiesto, el tamaño y el SHA-256 del
 ejecutable. Si hay una configuración, lectura/escritura de CV o descarga en
 curso, la actualización espera. Después reinicia el gateway; los datos locales
 se conservan y las sesiones en memoria se invalidan (hay que volver a entrar).
-Cuando hay una versión nueva disponible, la página **Ajustes de DigiCenter**
-muestra una píldora con la versión; tras un reinicio automático no se abre otra
-pestaña del navegador.
+La página **Ajustes de DigiCenter** muestra una píldora con el estado
+(“Actualizaciones: al día” o “Actualización disponible”) y una región
+`aria-live` anuncia los cambios a los lectores de pantalla. Tras un reinicio
+automático no se abre otra pestaña del navegador.
 
 Variables opcionales:
 
