@@ -12,7 +12,7 @@ gateway de DigiCenter. El código fuente no se publica aquí.
 
 Versión: **1.1.11**  
 SHA-256 del ejecutable: `0819b6533b6f67dc545d108db0ccba68758592154874ad2c8729b5364693f9f3`  
-Tamaño: `59273364` bytes
+Tamaño: `59273444` bytes
 
 **Novedades 1.1.11:** etiqueta de dirección del decoder corregida a 1–2047 (es/en/hu), campo numérico con mínimo 1; el gateway rechaza dirección 0 en `accessory.set` y `turnout.set`. Sin cambios de protocolo ni de seguridad de tiempos.
 

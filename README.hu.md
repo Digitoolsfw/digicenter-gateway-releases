@@ -12,7 +12,7 @@ frissítési jegyzékét** tartalmazza. A forráskód itt nem jelenik meg.
 
 Verzió: **1.1.11**  
 Az .exe SHA-256 értéke: `0819b6533b6f67dc545d108db0ccba68758592154874ad2c8729b5364693f9f3`  
-Méret: `59273364` bájt
+Méret: `59273444` bájt
 
 **Újdonságok az 1.1.11-ben:** a dekódercím felirat 1–2047-re javítva (es/en/hu), a számmező minimuma 1; a gateway elutasítja a 0 címet az `accessory.set` és `turnout.set` hívásokban. Protokoll- és időzítésbiztonsági változás nincs.
 
