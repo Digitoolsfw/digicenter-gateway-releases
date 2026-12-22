@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "1.1.3",
-  "url": "https://raw.githubusercontent.com/Digitoolsfw/digicenter-gateway-releases/main/gateway-1.1.3.exe",
-  "sha256": "ee76c3b35c39f786e8562067c8af12878cec65d7908d026db3a56c3f8fa89e7f",
-  "size": 58894517,
-  "signature": "S3RvhD73tHxVgHs0zraBdjMkt3CyyzXH8VbYtGaQcFQKOWF9srA/jgOw7qSUKlj+d1JHKzlyefQLVCE/ouPHDQ=="
+  "version": "1.1.4",
+  "url": "https://raw.githubusercontent.com/Digitoolsfw/digicenter-gateway-releases/main/gateway-1.1.4.exe",
+  "sha256": "0b1856d70e12b3aa3702afb6da8f8c9bac5fc36c9f0520288ccf1b9ca8c95a7c",
+  "size": 59246485,
+  "signature": "UfAxy40ECpjd7sf7Wk9zVrQYYI081o4JLmySVgTru8m4GKHjjIbDaPfn0ZJRLjtM2HmBD9nmAIACK8tKrY8ZBQ=="
 }

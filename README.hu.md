@@ -7,12 +7,12 @@ frissítési jegyzékét** tartalmazza. A forráskód itt nem jelenik meg.
 
 ## Letöltés
 
-- [gateway-1.1.3.exe](gateway-1.1.3.exe)
+- [gateway-1.1.4.exe](gateway-1.1.4.exe)
 - [manifest.json](manifest.json) — az aktuális verzió aláírt jegyzéke
 
-Verzió: **1.1.3**  
-Az .exe SHA-256 értéke: `ee76c3b35c39f786e8562067c8af12878cec65d7908d026db3a56c3f8fa89e7f`  
-Méret: `58894517` bájt
+Verzió: **1.1.4**  
+Az .exe SHA-256 értéke: `0b1856d70e12b3aa3702afb6da8f8c9bac5fc36c9f0520288ccf1b9ca8c95a7c`  
+Méret: `59246485` bájt
 
 ## Használat
 
