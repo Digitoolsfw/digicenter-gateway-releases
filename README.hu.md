@@ -7,14 +7,14 @@ frissítési jegyzékét** tartalmazza. A forráskód itt nem jelenik meg.
 
 ## Letöltés
 
-- [gateway-1.1.9.exe](gateway-1.1.9.exe)
+- [gateway-1.1.10.exe](gateway-1.1.10.exe)
 - [manifest.json](manifest.json) — az aktuális verzió aláírt jegyzéke
 
-Verzió: **1.1.9**  
-Az .exe SHA-256 értéke: `57a0c106ce617d4d187d0c1d02dd32d603c72226614fb0e3f824a9cc36c59af2`  
-Méret: `59264417` bájt
+Verzió: **1.1.10**  
+Az .exe SHA-256 értéke: `d697908639f11f089fe55ea8ccf45f6106b2ca3edaa0089706771b7eb7eacec1`  
+Méret: `59273364` bájt
 
-**Újdonságok az 1.1.9-ben:** A LOCO info Direct módban sorban olvassa a CV8→CV7→CV1→CV17→CV18→CV29 értékeket (3 s időtúllépés, legfeljebb 3 próba), minden értéket megjelenít; a végén kilép a programozási módból és bekapcsolja a vágányt. Minden sikeres Direct CV-olvasás/írás bekapcsolja a vágányt. A csak fejlesztőnek szóló diagnosztika/telemetria a Diagnosztika lapra korlátozódik; a Monitor, az élő analóg értékek és a RailCom mindenki számára látható marad. Az 1.1.6/1.1.7 CV- és RailCom 0x88 javításai is benne vannak.
+**Újdonságok az 1.1.10-ben (DCCext 0x54 biztonság):** az időbájt RZZZZZZZ: R a 7. bit, az idő (×100 ms) a 0–6. biteken. A váltóűrlap 1–126 tartományt fogad el, alapértéke 2 (200 ms), a 0-t és a 127-et elutasítja (127 = folyamatos bekapcsolás, tekercségés veszélye), megjeleníti az R/ms/adatbájt értékeket és megerősítést kér; a polaritás módosítása is megerősítést kér. A LOCO info/Direct és a csak fejlesztőnek szóló diagnosztika megmarad.
 
 ## Használat
 

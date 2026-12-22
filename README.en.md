@@ -7,14 +7,14 @@ DigiCenter gateway. The source code is not published here.
 
 ## Download
 
-- [gateway-1.1.9.exe](gateway-1.1.9.exe)
+- [gateway-1.1.10.exe](gateway-1.1.10.exe)
 - [manifest.json](manifest.json) — signed inventory of the current version
 
-Version: **1.1.9**  
-SHA-256 of the executable: `57a0c106ce617d4d187d0c1d02dd32d603c72226614fb0e3f824a9cc36c59af2`  
-Size: `59264417` bytes
+Version: **1.1.10**  
+SHA-256 of the executable: `d697908639f11f089fe55ea8ccf45f6106b2ca3edaa0089706771b7eb7eacec1`  
+Size: `59273364` bytes
 
-**What's new in 1.1.9:** LOCO info reads sequentially in Direct mode: CV8→CV7→CV1→CV17→CV18→CV29 (3 s timeout, up to 3 attempts), displaying each value; at the end it exits programming mode and restores track power. Every successful Direct CV read/write restores track power. Developer-only diagnostics/telemetry is limited to the Diagnostics tab; Monitor, live analog values and RailCom remain visible to all roles. Includes the earlier CV and RailCom 0x88 fixes.
+**What's new in 1.1.10 (DCCext 0x54 safety):** fixes the timing byte to RZZZZZZZ: R is bit 7 and time (×100 ms) is bits 0–6. The turnout form accepts 1–126, starts at 2 (200 ms), rejects 0 and 127 (127 = permanent-on, coil burnout risk), shows R/milliseconds/data byte and asks for confirmation; polarity changes also require confirmation. LOCO info/Direct and developer-only diagnostics are retained.
 
 ## Usage
 

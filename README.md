@@ -7,14 +7,14 @@ gateway de DigiCenter. El código fuente no se publica aquí.
 
 ## Descarga
 
-- [gateway-1.1.9.exe](gateway-1.1.9.exe)
+- [gateway-1.1.10.exe](gateway-1.1.10.exe)
 - [manifest.json](manifest.json) — inventario firmado de la versión actual
 
-Versión: **1.1.9**  
-SHA-256 del ejecutable: `57a0c106ce617d4d187d0c1d02dd32d603c72226614fb0e3f824a9cc36c59af2`  
-Tamaño: `59264417` bytes
+Versión: **1.1.10**  
+SHA-256 del ejecutable: `d697908639f11f089fe55ea8ccf45f6106b2ca3edaa0089706771b7eb7eacec1`  
+Tamaño: `59273364` bytes
 
-**Novedades 1.1.9:** LOCO info lee por Direct, en orden, CV8→CV7→CV1→CV17→CV18→CV29 (timeout 3 s, hasta 3 intentos), mostrando cada valor; al terminar sale de programación y enciende la vía. Toda lectura/escritura Direct exitosa enciende la vía. El diagnóstico/telemetría solo developer queda limitado a la pestaña Diagnóstico; Monitor, valores analógicos y RailCom siguen visibles para todos. Incluye los arreglos anteriores de CV y RailCom 0x88.
+**Novedades 1.1.10 (seguridad DCCext 0x54):** corrige el byte de tiempo a RZZZZZZZ: R en bit7 y tiempo (×100 ms) en bits0–6. El formulario de cambios admite 1–126, inicia en 2 (200 ms), rechaza 0 y 127 (127 = encendido permanente, riesgo de quemar bobinas), muestra R/milisegundos/byte y pide confirmación; la polaridad también pide confirmación antes de cambiar. Se mantienen LOCO info/Direct y diagnóstico solo developer.
 
 ## Uso
 
