@@ -7,12 +7,14 @@ frissítési jegyzékét** tartalmazza. A forráskód itt nem jelenik meg.
 
 ## Letöltés
 
-- [gateway-1.1.4.exe](gateway-1.1.4.exe)
+- [gateway-1.1.6.exe](gateway-1.1.6.exe)
 - [manifest.json](manifest.json) — az aktuális verzió aláírt jegyzéke
 
-Verzió: **1.1.4**  
-Az .exe SHA-256 értéke: `0b1856d70e12b3aa3702afb6da8f8c9bac5fc36c9f0520288ccf1b9ca8c95a7c`  
-Méret: `59246485` bájt
+Verzió: **1.1.6**  
+Az .exe SHA-256 értéke: `93c7b1ad7b22a69dfdd73e80333eef389b6b52772db48f6d1f31a00dc0062585`  
+Méret: `59249420` bájt
+
+**Újdonságok az 1.1.6-ban:** minden CV-írás visszaolvasással igazolódik; ha a POM-ellenőrzés NACK-ot ad, a teljes írás+olvasás ciklus megismétlődik. A 0x88 külön kezeli az 1. csatorna által észlelt címet (0, ha nincs válasz) és a kiválasztott mozdony 2. csatornás telemetriáját; a 0xC5 észleltlista változatlan.
 
 ## Használat
 

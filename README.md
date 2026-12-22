@@ -7,12 +7,14 @@ gateway de DigiCenter. El código fuente no se publica aquí.
 
 ## Descarga
 
-- [gateway-1.1.4.exe](gateway-1.1.4.exe)
+- [gateway-1.1.6.exe](gateway-1.1.6.exe)
 - [manifest.json](manifest.json) — inventario firmado de la versión actual
 
-Versión: **1.1.4**  
-SHA-256 del ejecutable: `0b1856d70e12b3aa3702afb6da8f8c9bac5fc36c9f0520288ccf1b9ca8c95a7c`  
-Tamaño: `59246485` bytes
+Versión: **1.1.6**  
+SHA-256 del ejecutable: `93c7b1ad7b22a69dfdd73e80333eef389b6b52772db48f6d1f31a00dc0062585`  
+Tamaño: `59249420` bytes
+
+**Novedades 1.1.6:** toda escritura de CV se confirma con relectura; si la verificación POM da NACK se reintenta el ciclo completo. El 0x88 separa la dirección detectada de Canal_1 (0 si no hay respuesta) de la telemetría de Canal_2 de la locomotora seleccionada; la lista 0xC5 no cambia.
 
 ## Uso
 
