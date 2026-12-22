@@ -7,14 +7,14 @@ frissítési jegyzékét** tartalmazza. A forráskód itt nem jelenik meg.
 
 ## Letöltés
 
-- [gateway-1.1.7.exe](gateway-1.1.7.exe)
+- [gateway-1.1.9.exe](gateway-1.1.9.exe)
 - [manifest.json](manifest.json) — az aktuális verzió aláírt jegyzéke
 
-Verzió: **1.1.7**  
-Az .exe SHA-256 értéke: `1305c1b63e61ea2cd4071b7fa3c847787961cb9a170df6be0451b578d06b04f4`  
-Méret: `59255773` bájt
+Verzió: **1.1.9**  
+Az .exe SHA-256 értéke: `57a0c106ce617d4d187d0c1d02dd32d603c72226614fb0e3f824a9cc36c59af2`  
+Méret: `59264417` bájt
 
-**Újdonságok az 1.1.7-ban:** a diagnosztika és a telemetria csak a `developer` szerepkörnek érhető el (Monitor és Diagnosztika lapok, élő analóg értékek, RailCom és műszaki adatok); a többi szerepkör `forbidden` hibát kap, és nem látja ezeket az adatokat. Az 1.1.6 javításai is benne vannak: minden CV-írás visszaolvasással igazolódik; ha a POM-ellenőrzés NACK-ot ad, a teljes írás+olvasás ciklus megismétlődik; a 0x88 külön kezeli az 1. csatorna által észlelt címet (0, ha nincs válasz) és a kiválasztott mozdony 2. csatornás telemetriáját; a 0xC5 észleltlista változatlan.
+**Újdonságok az 1.1.9-ben:** A LOCO info Direct módban sorban olvassa a CV8→CV7→CV1→CV17→CV18→CV29 értékeket (3 s időtúllépés, legfeljebb 3 próba), minden értéket megjelenít; a végén kilép a programozási módból és bekapcsolja a vágányt. Minden sikeres Direct CV-olvasás/írás bekapcsolja a vágányt. A csak fejlesztőnek szóló diagnosztika/telemetria a Diagnosztika lapra korlátozódik; a Monitor, az élő analóg értékek és a RailCom mindenki számára látható marad. Az 1.1.6/1.1.7 CV- és RailCom 0x88 javításai is benne vannak.
 
 ## Használat
 

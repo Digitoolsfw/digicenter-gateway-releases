@@ -7,14 +7,14 @@ gateway de DigiCenter. El código fuente no se publica aquí.
 
 ## Descarga
 
-- [gateway-1.1.7.exe](gateway-1.1.7.exe)
+- [gateway-1.1.9.exe](gateway-1.1.9.exe)
 - [manifest.json](manifest.json) — inventario firmado de la versión actual
 
-Versión: **1.1.7**  
-SHA-256 del ejecutable: `1305c1b63e61ea2cd4071b7fa3c847787961cb9a170df6be0451b578d06b04f4`  
-Tamaño: `59255773` bytes
+Versión: **1.1.9**  
+SHA-256 del ejecutable: `57a0c106ce617d4d187d0c1d02dd32d603c72226614fb0e3f824a9cc36c59af2`  
+Tamaño: `59264417` bytes
 
-**Novedades 1.1.7:** el diagnóstico y la telemetría son solo para el rol `developer` (pestañas Monitor y Diagnóstico, valores analógicos en vivo, RailCom y datos técnicos); los demás roles reciben `forbidden` y no ven esos datos. Incluye los arreglos de 1.1.6: toda escritura de CV se confirma con relectura; si la verificación POM da NACK se reintenta el ciclo completo; el 0x88 separa la dirección detectada de Canal_1 (0 si no hay respuesta) de la telemetría de Canal_2 de la locomotora seleccionada; la lista 0xC5 no cambia.
+**Novedades 1.1.9:** LOCO info lee por Direct, en orden, CV8→CV7→CV1→CV17→CV18→CV29 (timeout 3 s, hasta 3 intentos), mostrando cada valor; al terminar sale de programación y enciende la vía. Toda lectura/escritura Direct exitosa enciende la vía. El diagnóstico/telemetría solo developer queda limitado a la pestaña Diagnóstico; Monitor, valores analógicos y RailCom siguen visibles para todos. Incluye los arreglos anteriores de CV y RailCom 0x88.
 
 ## Uso
 
