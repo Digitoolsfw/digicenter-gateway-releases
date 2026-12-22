@@ -7,14 +7,14 @@ frissítési jegyzékét** tartalmazza. A forráskód itt nem jelenik meg.
 
 ## Letöltés
 
-- [gateway-1.1.10.exe](gateway-1.1.10.exe)
+- [gateway-1.1.11.exe](gateway-1.1.11.exe)
 - [manifest.json](manifest.json) — az aktuális verzió aláírt jegyzéke
 
-Verzió: **1.1.10**  
-Az .exe SHA-256 értéke: `d697908639f11f089fe55ea8ccf45f6106b2ca3edaa0089706771b7eb7eacec1`  
+Verzió: **1.1.11**  
+Az .exe SHA-256 értéke: `0819b6533b6f67dc545d108db0ccba68758592154874ad2c8729b5364693f9f3`  
 Méret: `59273364` bájt
 
-**Újdonságok az 1.1.10-ben (DCCext 0x54 biztonság):** az időbájt RZZZZZZZ: R a 7. bit, az idő (×100 ms) a 0–6. biteken. A váltóűrlap 1–126 tartományt fogad el, alapértéke 2 (200 ms), a 0-t és a 127-et elutasítja (127 = folyamatos bekapcsolás, tekercségés veszélye), megjeleníti az R/ms/adatbájt értékeket és megerősítést kér; a polaritás módosítása is megerősítést kér. A LOCO info/Direct és a csak fejlesztőnek szóló diagnosztika megmarad.
+**Újdonságok az 1.1.11-ben:** a dekódercím felirat 1–2047-re javítva (es/en/hu), a számmező minimuma 1; a gateway elutasítja a 0 címet az `accessory.set` és `turnout.set` hívásokban. Protokoll- és időzítésbiztonsági változás nincs.
 
 ## Használat
 

@@ -7,14 +7,14 @@ DigiCenter gateway. The source code is not published here.
 
 ## Download
 
-- [gateway-1.1.10.exe](gateway-1.1.10.exe)
+- [gateway-1.1.11.exe](gateway-1.1.11.exe)
 - [manifest.json](manifest.json) — signed inventory of the current version
 
-Version: **1.1.10**  
-SHA-256 of the executable: `d697908639f11f089fe55ea8ccf45f6106b2ca3edaa0089706771b7eb7eacec1`  
+Version: **1.1.11**  
+SHA-256 of the executable: `0819b6533b6f67dc545d108db0ccba68758592154874ad2c8729b5364693f9f3`  
 Size: `59273364` bytes
 
-**What's new in 1.1.10 (DCCext 0x54 safety):** fixes the timing byte to RZZZZZZZ: R is bit 7 and time (×100 ms) is bits 0–6. The turnout form accepts 1–126, starts at 2 (200 ms), rejects 0 and 127 (127 = permanent-on, coil burnout risk), shows R/milliseconds/data byte and asks for confirmation; polarity changes also require confirmation. LOCO info/Direct and developer-only diagnostics are retained.
+**What's new in 1.1.11:** decoder address label corrected to 1–2047 (es/en/hu), numeric field minimum 1; gateway rejects address 0 in `accessory.set` and `turnout.set`. No protocol or timing-safety changes.
 
 ## Usage
 

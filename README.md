@@ -7,14 +7,14 @@ gateway de DigiCenter. El código fuente no se publica aquí.
 
 ## Descarga
 
-- [gateway-1.1.10.exe](gateway-1.1.10.exe)
+- [gateway-1.1.11.exe](gateway-1.1.11.exe)
 - [manifest.json](manifest.json) — inventario firmado de la versión actual
 
-Versión: **1.1.10**  
-SHA-256 del ejecutable: `d697908639f11f089fe55ea8ccf45f6106b2ca3edaa0089706771b7eb7eacec1`  
+Versión: **1.1.11**  
+SHA-256 del ejecutable: `0819b6533b6f67dc545d108db0ccba68758592154874ad2c8729b5364693f9f3`  
 Tamaño: `59273364` bytes
 
-**Novedades 1.1.10 (seguridad DCCext 0x54):** corrige el byte de tiempo a RZZZZZZZ: R en bit7 y tiempo (×100 ms) en bits0–6. El formulario de cambios admite 1–126, inicia en 2 (200 ms), rechaza 0 y 127 (127 = encendido permanente, riesgo de quemar bobinas), muestra R/milisegundos/byte y pide confirmación; la polaridad también pide confirmación antes de cambiar. Se mantienen LOCO info/Direct y diagnóstico solo developer.
+**Novedades 1.1.11:** etiqueta de dirección del decoder corregida a 1–2047 (es/en/hu), campo numérico con mínimo 1; el gateway rechaza dirección 0 en `accessory.set` y `turnout.set`. Sin cambios de protocolo ni de seguridad de tiempos.
 
 ## Uso
 
