@@ -7,14 +7,14 @@ DigiCenter gateway. The source code is not published here.
 
 ## Download
 
-- [gateway-1.1.6.exe](gateway-1.1.6.exe)
+- [gateway-1.1.7.exe](gateway-1.1.7.exe)
 - [manifest.json](manifest.json) — signed inventory of the current version
 
-Version: **1.1.6**  
-SHA-256 of the executable: `93c7b1ad7b22a69dfdd73e80333eef389b6b52772db48f6d1f31a00dc0062585`  
-Size: `59249420` bytes
+Version: **1.1.7**  
+SHA-256 of the executable: `1305c1b63e61ea2cd4071b7fa3c847787961cb9a170df6be0451b578d06b04f4`  
+Size: `59255773` bytes
 
-**What's new in 1.1.6:** every CV write is confirmed by read-back; if POM verification returns NACK the full write+read cycle is retried. The 0x88 frame now separates the channel-1 detected address (0 when there is no response) from the selected locomotive's channel-2 telemetry; the 0xC5 list is unchanged.
+**What's new in 1.1.7:** diagnostics and telemetry are now restricted to the `developer` role (Monitor and Diagnostics tabs, live analog values, RailCom and technical data); other roles receive `forbidden` and do not see that data. Includes the 1.1.6 fixes: every CV write is confirmed by read-back; if POM verification returns NACK the full write+read cycle is retried; the 0x88 frame separates the channel-1 detected address (0 when there is no response) from the selected locomotive's channel-2 telemetry; the 0xC5 list is unchanged.
 
 ## Usage
 

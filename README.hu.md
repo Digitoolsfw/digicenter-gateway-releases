@@ -7,14 +7,14 @@ frissítési jegyzékét** tartalmazza. A forráskód itt nem jelenik meg.
 
 ## Letöltés
 
-- [gateway-1.1.6.exe](gateway-1.1.6.exe)
+- [gateway-1.1.7.exe](gateway-1.1.7.exe)
 - [manifest.json](manifest.json) — az aktuális verzió aláírt jegyzéke
 
-Verzió: **1.1.6**  
-Az .exe SHA-256 értéke: `93c7b1ad7b22a69dfdd73e80333eef389b6b52772db48f6d1f31a00dc0062585`  
-Méret: `59249420` bájt
+Verzió: **1.1.7**  
+Az .exe SHA-256 értéke: `1305c1b63e61ea2cd4071b7fa3c847787961cb9a170df6be0451b578d06b04f4`  
+Méret: `59255773` bájt
 
-**Újdonságok az 1.1.6-ban:** minden CV-írás visszaolvasással igazolódik; ha a POM-ellenőrzés NACK-ot ad, a teljes írás+olvasás ciklus megismétlődik. A 0x88 külön kezeli az 1. csatorna által észlelt címet (0, ha nincs válasz) és a kiválasztott mozdony 2. csatornás telemetriáját; a 0xC5 észleltlista változatlan.
+**Újdonságok az 1.1.7-ban:** a diagnosztika és a telemetria csak a `developer` szerepkörnek érhető el (Monitor és Diagnosztika lapok, élő analóg értékek, RailCom és műszaki adatok); a többi szerepkör `forbidden` hibát kap, és nem látja ezeket az adatokat. Az 1.1.6 javításai is benne vannak: minden CV-írás visszaolvasással igazolódik; ha a POM-ellenőrzés NACK-ot ad, a teljes írás+olvasás ciklus megismétlődik; a 0x88 külön kezeli az 1. csatorna által észlelt címet (0, ha nincs válasz) és a kiválasztott mozdony 2. csatornás telemetriáját; a 0xC5 észleltlista változatlan.
 
 ## Használat
 
